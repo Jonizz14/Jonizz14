@@ -1,26 +1,36 @@
 # Jakhongir Tukhtaev
 
-Full-stack developer from Tashkent. I build tools for learning: a school LMS, a desktop reader for English practice, and the web apps around them.
+High school student (class of 2028) and full-stack developer from Tashkent, Uzbekistan.
 
-[Telegram](https://t.me/jonizz_devvvv) · [LinkedIn](https://www.linkedin.com/in/jakhongir-tukhtaev-473b803b6/) · [Email](mailto:jahongirtuhtaev989@gmail.com)
+I am interested in how software can make learning more effective. Most of my work starts from a problem I see at my own school or in my own studies, such as managing school information or practising English reading every day.
 
 ## Projects
 
-- **[Knowza](https://knowza.uz)**: an AI learning ecosystem for students and schools. My company and main project. Private code.
-- **[Inkwell](https://github.com/Jonizz14/inkwell)**: an offline PDF reader for daily English reading practice, with highlights, vocabulary, notes, flashcards and reading stats. Electron, JavaScript, Swift. AGPL-3.0. [Download for macOS and Windows](https://github.com/Jonizz14/inkwell/releases/latest)
-- **[Unimind](https://github.com/Jonizz14/Unimind)**: one interface for OpenAI, Anthropic and Gemini, with usage and cost tracking. React, Django. [Live demo](https://unimind-lac.vercel.app)
-- **[School Website](https://github.com/Jonizz14/School-Website)**: an information portal for the Sergeli District Specialized School, with a Gemini-based helper bot. React, Vite. [Live](https://school-website-inky-kappa.vercel.app)
+**[Inkwell](https://github.com/Jonizz14/inkwell)**: an offline desktop PDF reader for daily English reading practice. It saves new words with the sentences they came from and offers highlights, notes, flashcards and reading statistics. Open source (AGPL-3.0), available for [macOS and Windows](https://github.com/Jonizz14/inkwell/releases/latest).
+*Electron, JavaScript, Swift*
 
-## Stack
+**[School Website](https://github.com/Jonizz14/School-Website)**: an information portal for the Sergeli District Specialized School with news, announcements, teachers, clubs and a Gemini-based helper bot. [View site](https://school-website-inky-kappa.vercel.app)
+*React, Vite*
 
-JavaScript, React, Vite, Node.js, Electron, Python, Django, Swift
+**[Unimind](https://github.com/Jonizz14/Unimind)**: a single interface for OpenAI, Anthropic and Gemini models, with usage analytics and cost tracking. [Live demo](https://unimind-lac.vercel.app)
+*React, Django*
+
+**Knowza** (past project): an AI learning platform for students and schools, which I founded.
+
+## Leadership
+
+- **IT Minister**, Sergeli District Specialized School: school LMS and websites
+- **Digital Media Lead** at school
+- **Tech Lead**, Teenology team
+
+## Technical skills
+
+JavaScript, Python, Swift, HTML, CSS, React, Node.js, Django, Electron, Git
 
 ## How I work
 
-- I build with an AI pair-programmer ([Claude Code](https://claude.com/claude-code)). I decide what to make and how it should look and feel, test it in the real app, and ship it. The commits show this in their `Co-Authored-By` lines.
-- I care most about the feel: smooth motion, a calm black-and-white interface, nothing that jumps.
-- Still learning every day. Most of my repositories are young, and some are private.
+I use an AI coding assistant ([Claude Code](https://claude.com/claude-code)) in development. I decide what to build and how it should work, test each change in the real application, and release it. The commit history records this through `Co-Authored-By` lines.
 
----
+## Contact
 
-Open to freelance work and collaboration in EdTech and web apps.
+[Email](mailto:jahongirtuhtaev989@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jakhongir-tukhtaev-473b803b6/) · [Telegram](https://t.me/jonizz_devvvv)
